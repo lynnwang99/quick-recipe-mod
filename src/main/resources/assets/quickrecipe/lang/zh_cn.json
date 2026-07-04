@@ -1,0 +1,6 @@
+{
+  "mod.quickrecipe.name": "快速合成配方",
+  "mod.quickrecipe.description": "按 R 键快速查看物品合成配方",
+  "command.quickrecipe.recipe": "查看合成配方",
+  "command.quickrecipe.usage": "查看物品用途"
+}

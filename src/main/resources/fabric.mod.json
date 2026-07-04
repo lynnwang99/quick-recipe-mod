@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "quickrecipe",
+  "version": "${version}",
+  "name": "Quick Recipe (快速合成配方)",
+  "description": "按 R 键快速查看当前手持物品的合成配方和用途",
+  "authors": [
+    "DaBaiTu"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/quickrecipe/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.quickrecipe.QuickRecipeMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.22",
+    "fabric-api": "*",
+    "minecraft": ">=1.20.1",
+    "java": ">=17"
+  }
+}
